@@ -1,7 +1,7 @@
-pkgbase = rtrlib
+pkgbase = rtrlib-git
 	pkgdesc = RPKI-RTR client library
-	pkgver = 0.8.0
-	pkgrel = 2
+	pkgver = 0.8.0.r59.g03a6dd7
+	pkgrel = 1
 	url = https://github.com/rtrlib/rtrlib
 	arch = x86_64
 	arch = i686
@@ -18,4 +18,4 @@ pkgbase = rtrlib
 	source = git+https://gitea.classfun.cn:4443/mirrors/rtrlib
 	md5sums = SKIP
 
-pkgname = rtrlib
+pkgname = rtrlib-git
